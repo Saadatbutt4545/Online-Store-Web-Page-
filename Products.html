@@ -1,0 +1,307 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>E-Commerce Webpage</title>
+        <link rel="stylesheet" href="/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    </head>
+            
+    <body>
+
+        <!-- Header Section -->
+        <header>    
+            <div class="logo">
+                <img src="/images/logo.png" alt="Logo">
+                <div class="logo-text">
+                    <p class="big-logo">Mavericks</p>
+                    <p class="small-logo">E Shop</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Products.html">Products</a></li>
+                    <li><a href="AboutUs.html">About Us</a></li>
+                    <li><a href="ContactUs.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            
+            <div class="search-box">
+                    <input type="text" class="search-input" placeholder="Search products...">
+                    <div class="search-results"></div>
+                </div>
+                <div class="cart-container">
+                    <div class="cart-icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                            🛒
+
+                        <span class="cart-count">0</span>
+                    </div>
+                    <div class="cart-dropdown"></div>
+                </div>  
+                </div>
+                </div>
+                </div>
+                
+                
+                
+            
+
+                
+
+                <!--Sidebar Section-->
+                    <input type="checkbox" id="sidebar-toggle">
+                    
+            <div class="nav-container">
+            <label for="sidebar-toggle" class="hamburger">☰</label>
+            </div>
+        
+
+            
+
+            <div class="sidebar">
+                <label for="sidebar-toggle" class="close-btn">×</label>
+                <div class="sidebar-content">
+                <nav class="sidebar-nav">
+                    <a href="index.html">Home</a>
+                    <a href="Products.html">Products</a>
+                    <a href="AboutUs.html">About Us</a>
+                    <a href="ContactUs.html">Contact Us</a>
+                </nav>
+                
+                <div class="sidebar-search">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search">
+                        <button>Search</button>
+                        
+        
+
+                    </div>
+                </div>
+                </div>
+            </div>
+            </div>
+            
+            
+        <div class="overlay"></div>
+                
+        </header>
+
+        <!-- Slider Image -->
+
+        <div class="slider">
+            <main>
+            <figure>
+                <div class="slide">
+                    <img src="/images/slider/slide-1.jpg" alt="Slide 1">
+                    <h1>Sale upto 25% off</h1>
+                </div>
+                <div class="slide">
+                    <img src="/images/slider/slide-2.jpg" alt="Slide 2">
+                    <h1>Sale upto 25% off</h1>
+                </div>
+                <div class="slide">
+                    <img src="/images/slider/slide-3.jpg" alt="Slide 3">
+                    <h1>Sale upto 25% off</h1>
+                </div>
+                <div class="slide">
+                    <img src="/images/slider/slide-4.jpg" alt="Slide 4">
+                    <h1>Sale upto 25% off</h1>
+                </div>
+            </figure>
+        </div>
+        <style>
+            .top-banner {
+                width: 100%;
+                height: 200px;
+                background-color: #ff6b6b;
+                animation: colorChange 8s infinite;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                padding: 10px;
+                box-sizing: border-box;
+            }
+
+            @keyframes colorChange {
+                0% { background-color: #ff6b6b; }
+                25% { background-color: #ff8585; }
+                50% { background-color: #ff9999; }
+                75% { background-color: #ff8585; }
+                100% { background-color: #ff6b6b; }
+            }
+
+            .banner-text {
+                color: white;
+                font-family: Arial, sans-serif;
+                font-size: 18px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="top-banner">
+            <div class="banner-text">
+                <h1>Welcome to Your Best Online Shop</h1>
+                <br>
+                <p>Get the best products at amazing prices!</p>
+                <br>
+                <p>Upto 25% off on all products</p>
+                <br>
+                <a href="#shop" class="shop-now">Shop Now</a>
+
+            </div>
+        </div>
+        <style>
+            .banner {
+                width: 100%;
+                height: 200px;
+                animation: colorChange 8s infinite;
+            }
+
+            @keyframes colorChange {
+                0% { background-color: #ff6b6b; }
+                25% { background-color: #000000; }
+                50% { background-color: #45b7d1; }
+                75% { background-color: #FFD700; }
+                100% { background-color: #ff6b6b; }
+            }
+        </style>
+        <br>
+        <br>
+        
+        <div class="filter-buttons">
+            <button class="filter-button">All</button>
+            <button class="filter-button">New Arrivals</button>
+            <button class="filter-button">Best Sellers</button>
+            <button class="filter-button">Featured</button>
+        </div>
+
+        
+        
+                <div class="card-container">
+                <div class="card">
+                    <img src="/images/Shop-1.jpg" alt="Shop-1">
+                    <div class="product-info">
+                        <h3 class="product-title">Bottle Mockups</h3>
+                        <div class="product-price">$99.99</div>
+                        <div class="product-rating">★★★★☆</div> 
+                        <button class="add-to-cart" onclick="addToCart(0)">Add to Cart</button>
+                    
+                </div>
+                </div>
+                
+                    
+                <div class="card">
+                    <img src="/images/Shop-2.jpg" alt="Shop-2">
+                    <div class="product-info">
+                        <h3 class="product-title">Premmium Skincare</h3>
+                        <div class="product-price">$99.99</div>
+                        <div class="product-rating">★★★★☆</div>    
+                        <button class="add-to-cart" onclick="addToCart(1)">Add to Cart</button>
+                    
+                </div>
+                </div>
+                <div class="card">
+                    <img src="/images/Shop-3.jpg" alt="Shop-3">
+                    <div class="product-info">
+                        <h3 class="product-title">Handbag Collection</h3>
+                        <div class="product-price">$99.99</div>
+                        <div class="product-rating">★★★★☆</div>   
+                        <button class="add-to-cart" onclick="addToCart(2)">Add to Cart</button>
+                    
+                </div>
+                </div>
+                <div class="card">
+                    <img src="/images/Shop-4.jpg" alt="Shop-4">
+                    <div class="product-info">
+                        <h3 class="product-title">Fashion Essentials</h3>
+                        <div class="product-price">$99.99</div>
+                        <div class="product-rating">★★★★☆</div>                  
+                        <button class="add-to-cart" onclick="addToCart(3)">Add to Cart</button>
+                    
+                </div>
+                </div>
+                
+            </div>
+            </div>
+            </div>
+            <script src="script.js"></script>
+
+        
+    <br>
+    <br>
+    <br>
+
+
+
+    <!--Footer Section-->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="Products.html">Products</a></li>
+                        <li><a href="AboutUs.html">About Us</a></li>
+                        <li><a href="ContactUs.html">Contact Us</a></li>
+                    </ul>
+            </div>
+
+            <!--2nd Column-->
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Fast Delivery</a></li>
+                    <li><a href="#">24/7 Support</a></li>
+                    <li><a href="#">Easy Returns</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                </ul>
+        </div>
+
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Linkedin</a></li>
+                    </ul>
+            </div>
+
+                <!-- 3th Column -->
+
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <form action="">
+                        <input type="text" placeholder="Your Name" class="inputName">
+                        <input type="email" placeholder="Enter Company Email" class="inputEmail">
+                        <input type="submit" value="Submit" class="inputSubmit">
+                    </form>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col">
+                    <p>Copyright &copy; 2025; Designed by <span class="designer">Saadat Ali</span> </p>
+                </div>
+                <div class="socialIcons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        
+    </footer>
+    </body>
+    </html>
+
+
+
+
+
